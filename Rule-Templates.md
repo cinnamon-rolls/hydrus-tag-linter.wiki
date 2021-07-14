@@ -9,7 +9,7 @@ template you study, make it the `Default` template.
 
 - `default` (see blow)
 - [[Rule Template: Helicopter Parent]]
-- [[Rule Template: Mutual Exlusivity]]
+- [[Rule Template: Mutual Exclusion]]
 - [[Rule Template: Tag Disambiguation]]
 
 ## Default Template
