@@ -13,7 +13,7 @@ A long time ago, an error in the public tag repository was introduced that
 caused `green eyes` to become synonymous with `garrison cap`, meaning that all
 files tagged with `garrison cap` were also tagged with `green eyes` and vice
 versa. This tag rule can be used pragmatically to separate these tags back out.
-Note that if a tag actually should have `green eyes` or `garrison cap`, then it
+Note that if a file actually should have `green eyes` or `garrison cap`, then it
 can be marked as an exemption.
 
 ```json
